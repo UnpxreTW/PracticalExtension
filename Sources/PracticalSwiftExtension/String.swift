@@ -11,9 +11,9 @@ import Foundation
 extension String.Encoding {
 
 	public static var big5: String.Encoding {
-		let cfEncoding: CFStringEncodings = .big5
+		let CFEncoding: CFStringEncodings = .big5
 		// swiftformat:disable:next propertyTypes
-		let nsEncoding = CFStringConvertEncodingToNSStringEncoding(CFStringEncoding(cfEncoding.rawValue))
-		return String.Encoding(rawValue: nsEncoding)
+		let NSEncoding: UInt = CFStringConvertEncodingToNSStringEncoding(CFStringEncoding(CFEncoding.rawValue))
+		return String.Encoding(rawValue: NSEncoding)
 	}
 }
