@@ -19,7 +19,6 @@ extension Data {
 		var data: Data = .init()
 		data = Swift.withUnsafeBytes(of: value) { Data($0) }
 		if let size {
-			// swiftformat:disable:next propertyTypes
 			let valueSize: Int = MemoryLayout.size(ofValue: value)
 			if size > valueSize {
 				data.append(contentsOf: Array(

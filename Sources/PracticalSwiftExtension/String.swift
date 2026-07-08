@@ -12,7 +12,6 @@ extension String.Encoding {
 
 	public static var big5: String.Encoding {
 		let CFEncoding: CFStringEncodings = .big5
-		// swiftformat:disable:next propertyTypes
 		let NSEncoding: UInt = CFStringConvertEncodingToNSStringEncoding(CFStringEncoding(CFEncoding.rawValue))
 		return String.Encoding(rawValue: NSEncoding)
 	}
