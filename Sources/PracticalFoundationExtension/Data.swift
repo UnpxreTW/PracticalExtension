@@ -19,7 +19,7 @@ extension Data {
 		var data: Data = .init()
 		data = Swift.withUnsafeBytes(of: value) { Data($0) }
 		if let size {
-			let valueSize: MemoryLayout = .size(ofValue: value)
+			let valueSize: Int = MemoryLayout.size(ofValue: value)
 			if size > valueSize {
 				data.append(contentsOf: Array(
 					repeating: 0,
