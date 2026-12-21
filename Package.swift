@@ -13,7 +13,7 @@ let package = Package(
 		.library(name: "PracticalUIKitExtension", targets: ["PracticalUIKitExtension"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/UnpxreTW/SwiftStyleKit.git", exact: "2.1.0"),
+		.package(url: "https://github.com/UnpxreTW/SwiftStyleKit.git", exact: "2.2.0"),
 	],
 	targets: [
 		.target(
