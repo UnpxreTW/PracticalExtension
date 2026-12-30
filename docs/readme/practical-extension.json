@@ -1,0 +1,3 @@
+{"name":"PracticalExtension","height":300,
+"en":{"line":"Small, practical extensions for Swift.","points":["Greatest common divisor, Optional helpers and Big5 text encoding.","App information from Bundle, and Data from numeric values.","UIView initializers that take a background color."]},
+"zh":{"line":"小而實用的 Swift 擴展。","points":["最大公因數、Optional 輔助方法與 Big5 文字編碼。","從 Bundle 讀取 App 資訊，把數值轉成 Data。","可指定背景色的 UIView 初始化方法。"]}}
