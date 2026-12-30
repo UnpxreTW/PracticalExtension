@@ -11,7 +11,9 @@ path = [
 	"Package.swift",
 	"README.md",
 	"docs/CODEOWNERS",
+	"docs/README.zh-TW.md",
 	"docs/SECURITY.md",
+	"docs/readme/**",
 ]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 Unpxre (GitHub: UnpxreTW)"
